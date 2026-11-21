@@ -240,6 +240,7 @@
         nodejs
         protonup-qt
         cloudflared
+        godot
 
         nerd-fonts.jetbrains-mono
       ];
