@@ -49,11 +49,11 @@
           theme = "MikuPlymouth";
         };
 
-        initrd = {
-          # systemd.enable = false;
-          # verbose = false;
-          # kernelModules = [ "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
-        };
+        # initrd = {
+        #   # systemd.enable = false;
+        #   # verbose = false;
+        #   # kernelModules = [ "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
+        # };
 
         consoleLogLevel = 3;        
 
@@ -232,7 +232,6 @@
         android-tools
         xwayland
         xwayland-satellite
-        mpvpaper
         mcontrolcenter
         obs-studio
         qemu
