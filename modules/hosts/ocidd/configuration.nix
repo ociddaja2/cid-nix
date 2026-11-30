@@ -15,6 +15,7 @@
         self.nixosModules.noctalia
         self.nixosModules.ociddHome
         inputs.home-manager.nixosModules.home-manager
+        ./esp32-serial.nix
       ];
 
       # Bootloader
