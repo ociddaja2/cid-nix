@@ -22,7 +22,8 @@
           pkgs.luarocks
           pkgs.lua5_1
           pkgs.scrcpy
-          pkgs.vscodium
+          pkgs.vinegar
+          pkgs.lutris
   
           pkgs.google-fonts
         ];
