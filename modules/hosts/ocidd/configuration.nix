@@ -242,7 +242,7 @@
         godot
         proton-vpn
         opencode
-        xautoclicker
+        xautoclick
 
         nerd-fonts.jetbrains-mono
       ];
