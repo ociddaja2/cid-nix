@@ -243,6 +243,7 @@
         proton-vpn
         opencode
         xautoclick
+        herdr
 
         nerd-fonts.jetbrains-mono
       ];
