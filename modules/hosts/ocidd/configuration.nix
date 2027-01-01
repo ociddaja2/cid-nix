@@ -240,6 +240,9 @@
         protonup-qt
         cloudflared
         godot
+        proton-vpn
+        opencode
+        xautoclicker
 
         nerd-fonts.jetbrains-mono
       ];
@@ -263,9 +266,13 @@
         open = true;
         modesetting.enable = true;
 
+        nvidiaSettings = true;
+
+        package = config.boot.kernelPackages.nvidiaPackages.stable;
+
         powerManagement = {
-          enable = true;
-          finegrained = true;
+          enable = false;
+          finegrained = false;
         };
 
         # # Konfigurasi Prime Offload
